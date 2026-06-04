@@ -1,0 +1,6 @@
+{
+  "name": "English Learning Ecosystem Platform",
+  "description": "A scalable English Learning Ecosystem supporting English Kids, Juniors, Seniors, and TOEFL preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
